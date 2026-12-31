@@ -1,12 +1,39 @@
 {
-  "name": "create-mern-auth-kit",
+  "name": "@kodexy/create-mern-auth-kit",
   "version": "1.0.0",
   "description": "Scaffold a production-ready MERN authentication starter",
   "type": "module",
-  "bin": { "create-mern-auth-kit": "./bin/index.js" },
-  "files": ["bin", "templates", "README.md"],
-  "engines": { "node": ">=22.22.0" },
-  "keywords": ["mern", "auth", "jwt", "express", "mongodb", "react", "vite", "tailwind", "scaffold", "cli"],
+  "bin": {
+    "create-mern-auth-kit": "./bin/index.js"
+  },
+  "files": [
+    "bin",
+    "templates",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com"
+  },
+  "bugs": {
+    "url": "https://github.com"
+  },
+  "homepage": "https://github.com",
+  "engines": {
+    "node": ">=22.22.0"
+  },
+  "keywords": [
+    "mern",
+    "auth",
+    "jwt",
+    "express",
+    "mongodb",
+    "react",
+    "vite",
+    "tailwind",
+    "scaffold",
+    "cli"
+  ],
   "license": "MIT",
   "dependencies": {
     "fs-extra": "^11.3.0",
