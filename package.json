@@ -1,0 +1,16 @@
+{
+  "name": "create-mern-auth-kit",
+  "version": "1.0.0",
+  "description": "Scaffold a production-ready MERN authentication starter",
+  "type": "module",
+  "bin": { "create-mern-auth-kit": "./bin/index.js" },
+  "files": ["bin", "templates", "README.md"],
+  "engines": { "node": ">=22.22.0" },
+  "keywords": ["mern", "auth", "jwt", "express", "mongodb", "react", "vite", "tailwind", "scaffold", "cli"],
+  "license": "MIT",
+  "dependencies": {
+    "fs-extra": "^11.3.0",
+    "picocolors": "^1.1.1",
+    "prompts": "^2.4.2"
+  }
+}
